@@ -48,7 +48,7 @@ def testing(network, val, device=config.para.device, save_img=True):
     recon_root = f"./bipolar_test/{config.para.rate}_{config.para.alpha}"
     if not os.path.isdir(recon_root):
         os.makedirs(recon_root, exist_ok=True)
-    datasets = ["128NT" "128UNT" "BSD68"]
+    datasets = ["128NT", "128UNT", "BSD68"]
     with torch.no_grad():
         for one_dataset in datasets:
             print(one_dataset + " reconstruction start")
